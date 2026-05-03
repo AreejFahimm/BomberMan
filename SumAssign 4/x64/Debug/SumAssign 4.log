@@ -1,0 +1,17 @@
+﻿  Bomb.cpp
+  Enemy.cpp
+  Entity.cpp
+  Player.cpp
+  maingame.cpp
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,44): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,44): warning C4244:         with
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,44): warning C4244:         [
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,44): warning C4244:             T=float
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,44): warning C4244:         ]
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,28): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,28): warning C4244:         with
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,28): warning C4244:         [
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,28): warning C4244:             T=float
+D:\VS\SumAssign 4\SumAssign 4\maingame.cpp(76,28): warning C4244:         ]
+  Generating Code...
+  SumAssign 4.vcxproj -> D:\VS\SumAssign 4\x64\Debug\SumAssign 4.exe

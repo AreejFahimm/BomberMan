@@ -1,0 +1,6 @@
+﻿  main.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 11 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  SumAssign 4.vcxproj -> D:\VS\SumAssign 4\x64\Release\SumAssign 4.exe
